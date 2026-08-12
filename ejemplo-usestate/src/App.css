@@ -37,6 +37,19 @@ h3 {
   border: 2px #e2e2e2 solid;
   padding: 10px 10px;
 } */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+
+  background-color: #fffdf5;
+
+  background-image: repeating-linear-gradient(
+    #fffdf5 0px,
+    #fffdf5 29px,
+    #c9dff2 30px
+  );
+}
 
 .shopping-list {
   width: 400px;
