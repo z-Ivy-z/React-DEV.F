@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f3f4f8;
+  color: #1c1f33;
+}
+
+.app {
+  max-width: 420px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+input {
+  padding: 0.5rem;
+  width: 7rem;
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 6px;
+  background: #4f5bd5;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.message {
+  font-size: 1.1rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.message.ok {
+  color: #1a7f37;
+  font-weight: 600;
+}
+
+.message.pista {
+  color: #b35900;
+}
+
+.error {
+  color: #c62828;
+  font-size: 0.9rem;
+}
