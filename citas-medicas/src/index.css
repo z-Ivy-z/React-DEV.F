@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f3f6f9;
+  color: #1c2b36;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: #0f6e8c;
+}
+
+.nav a {
+  color: #d6eef6;
+  text-decoration: none;
+}
+
+.nav a.active {
+  color: white;
+  font-weight: 700;
+  border-bottom: 2px solid white;
+}
+
+.contenido {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.lista {
+  padding-left: 1.2rem;
+  line-height: 1.9;
+}
