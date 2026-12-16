@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f5f8fa;
+  color: #14171a;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: #1d9bf0;
+}
+
+.nav a {
+  color: #e6f4fd;
+  text-decoration: none;
+}
+
+.nav a.active {
+  color: white;
+  font-weight: 700;
+}
+
+.contenido {
+  max-width: 560px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.card p {
+  margin: 0;
+}
+
+.tweets {
+  list-style: none;
+  padding: 0;
+}
+
+input,
+textarea {
+  padding: 0.5rem;
+  font: inherit;
+  border: 1px solid #ccd6dd;
+  border-radius: 6px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: #1d9bf0;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.link {
+  background: none;
+  padding: 0;
+  color: #0b6aa8;
+  text-decoration: underline;
+}
+
+.nav button.link {
+  color: #e6f4fd;
+  margin-left: auto;
+}
+
+.error {
+  color: #c62828;
+}
+
+.aviso {
+  color: #8a5a00;
+}
